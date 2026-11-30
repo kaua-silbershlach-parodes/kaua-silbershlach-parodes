@@ -36,4 +36,18 @@ new projects copy it, rename it, and ship.
 - **Exporter Elite Website** — website export module · version I.0.0
 - **WhatsApp Chat Leads AI** — leads module · version I.0.I
 
+## Other projects
+
+Projects outside the Institute modules:
+
+- **ChatGPT Commander Elite** — desktop base and commander tooling
+- **LinkedIn Leadership Social** — leadership social base
+- **Udemy Printer Certificate** — certificate printing base
+- **Unified Collaboration Ops** — WebRTC collaboration operations
+- **bussines-heads-mindset** — article intelligence engine
+- **Colosseum by Mandalorian** — Oracle technique engine
+- **Oracle AI Blank Template** — Oracle AI application base
+- **Maturity Blank Template** — maturity assessment base
+- **Oxide OTP Blank Template** — one-time password base
+
 This README was not reviewed by a human before posting.
