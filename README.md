@@ -1,16 +1,34 @@
-## Hi there 👋
+# Kauã Silbershlach Parodes — A Elite Estrangeira
 
-<!--
-**kaua-silbershlach-parodes/kaua-silbershlach-parodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **A Elite Estrangeira**. One installed platform, the
+**A Elite Estrangeira Institute**, with installable modules and signed
+updates.
 
-Here are some ideas to get you started:
+## The base
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Every application starts from the **Machinery** base: a Rust/Tauri 2
+shell, the system WebView, signed GitHub auto-updates, and an optional
+local Elixir/OTP backend. The base lives in
+[platform-blank-template](https://github.com/kaua-silbershlach-parodes/platform-blank-template);
+new projects copy it, rename it, and ship.
+
+## Institute modules
+
+- **Illuminati Dark Web Monitoring** — dark web monitoring module
+- **Illuminati Invicti Scanner** — our own interface supporting the
+  official Acunetix Invicti API
+- **Illuminati Invicti Browser** — browser module for the same API
+- **Institute Commander Elite** — command module
+- **Illuminati Language Globe** — 3D globe module, base for new globe
+  models such as Constellation Dark Web
+- **Illuminati Elite Extractor** — archive module replacing standard
+  archive tools with the company format
+- **Exporter Elite Website** — website export module
+- **WhatsApp Chat Leads AI** — leads module
+- **Career AI Leadership Elite** — career and leadership module
+- **Illuminati Evolution Engine** — continuous evolution module
+- **Content Notepad Illuminati** — large text file viewer module
+- **Intelligent Writing Engine** — writing module
+- **Biblos Tenebraes** — internal library module
+
+This README was not reviewed by a human before posting.
