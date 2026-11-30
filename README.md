@@ -4,14 +4,6 @@ Founder of **A Elite Estrangeira**. One installed platform, the
 **A Elite Estrangeira Institute**, with installable modules and signed
 updates.
 
-## Origin
-
-A Elite Estrangeira comes from Modern Satanism: the
-[Church of Satan](https://www.churchofsatan.com/) and the
-[Igreja de Satã do Brasil](https://igrejadesata.com/) — a non-theistic
-philosophy of self-mastery, critical thinking without dogma, and
-identity built deliberately.
-
 ## The base
 
 Every application starts from the **Machinery** base: a Rust/Tauri 2
