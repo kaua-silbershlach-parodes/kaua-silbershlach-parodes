@@ -12,6 +12,8 @@ local Elixir/OTP backend. The base lives in
 [platform-blank-template](https://github.com/kaua-silbershlach-parodes/platform-blank-template);
 new projects copy it, rename it, and ship. The **Kauã Silbershlach
 Parodes** executable in this repository is my portfolio application.
+The same release carries the Android build as a separate APK for direct
+download; the Capacitor project for Android and iOS lives in `capacitor/`.
 
 ## Institute modules
 
