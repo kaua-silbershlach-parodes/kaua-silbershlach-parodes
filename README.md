@@ -12,6 +12,38 @@ A Elite Estrangeira comes from Modern Satanism: the
 philosophy of self-mastery, critical thinking without dogma, and
 identity built deliberately.
 
+### Sovereignty is not only rejecting masters
+
+It is acquiring the capacity to govern everything that could govern
+you. Freedom is the greatest good. Self-mastery is its condition.
+Realization is its concrete expression. Community is the voluntary
+multiplication of individual capacity.
+
+### Reality above dogma
+
+No founder, symbol, leader, or text stands above the facts. A belief
+must change when reality contradicts it. In practice: admit error,
+revise opinion, separate evidence from desire, and abandon explanations
+that no longer work.
+
+### Freedom and real capacity
+
+A person can be legally free and still be governed by fear, debt,
+addiction, disinformation, or the need for approval. Sovereignty means
+expanding real options.
+
+### Self-mastery without repression
+
+Self-mastery is feeling without falsifying, understanding without
+surrendering, and acting without handing all command to the momentary
+state.
+
+### Pleasure without guilt and without servitude
+
+The question is not whether a practice offends a religious moral. It
+is whether it expands or reduces freedom, health, resources, bonds,
+and capacity of choice.
+
 ## The base
 
 Every application starts from the **Machinery** base: a Rust/Tauri 2
