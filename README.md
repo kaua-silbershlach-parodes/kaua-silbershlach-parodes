@@ -22,21 +22,21 @@ new projects copy it, rename it, and ship.
 
 ## Institute modules
 
-- **Illuminati Dark Web Monitoring** — dark web monitoring module
+- **Illuminati Dark Web Monitoring** — dark web monitoring module · version I.0.0
 - **Illuminati Invicti Scanner** — our own interface supporting the
-  official Acunetix Invicti API
-- **Illuminati Invicti Browser** — browser module for the same API
-- **Institute Commander Elite** — command module
+  official Acunetix Invicti API · version I.0.0
+- **Illuminati Invicti Browser** — browser module for the same API · version —
+- **Institute Commander Elite** — command module · version I.II.I
 - **Illuminati Language Globe** — 3D globe module, base for new globe
-  models such as Constellation Dark Web
+  models such as Constellation Dark Web · version —
 - **Illuminati Elite Extractor** — archive module replacing standard
-  archive tools with the company format
-- **Exporter Elite Website** — website export module
-- **WhatsApp Chat Leads AI** — leads module
-- **Career AI Leadership Elite** — career and leadership module
-- **Illuminati Evolution Engine** — continuous evolution module
-- **Content Notepad Illuminati** — large text file viewer module
-- **Intelligent Writing Engine** — writing module
-- **Biblos Tenebraes** — internal library module
+  archive tools with the company format · version I.0.I
+- **Exporter Elite Website** — website export module · version I.0.0
+- **WhatsApp Chat Leads AI** — leads module · version I.0.I
+- **Career AI Leadership Elite** — career and leadership module · version I.0.0
+- **Illuminati Evolution Engine** — continuous evolution module · version I.III.0
+- **Content Notepad Illuminati** — large text file viewer module · version —
+- **Intelligent Writing Engine** — writing module · version —
+- **Biblos Tenebraes** — internal library module · Books I–XXXIV
 
 This README was not reviewed by a human before posting.
