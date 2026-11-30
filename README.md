@@ -25,15 +25,15 @@ new projects copy it, rename it, and ship.
 - **Illuminati Elite Extractor** — archive module replacing standard
   archive tools with the company format · version I.0.I
 - **Illuminati Evolution Engine** — continuous evolution module · version I.III.0
+- **Intelligent Writing Engine** — writing module · version pending
+- **Institute Commander Elite** — command module · version I.II.I
 
 ### Institute and company
 
-- **Institute Commander Elite** — command module · version I.II.I
 - **Biblos Tenebraes** — internal library module · Books I–XXXIV
 - **Career AI Leadership Elite** — career and leadership module · version I.0.0
 - **Content Notepad Illuminati** — large text file viewer module · version pending
 - **Exporter Elite Website** — website export module · version I.0.0
-- **Intelligent Writing Engine** — writing module · version pending
 - **WhatsApp Chat Leads AI** — leads module · version I.0.I
 
 This README was not reviewed by a human before posting.
