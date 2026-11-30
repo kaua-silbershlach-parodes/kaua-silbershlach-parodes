@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kauã Silbershlach Parodes</string>
+    <string name="title_activity_main">Kauã Silbershlach Parodes</string>
+    <string name="package_name">com.aeliteestrangeira.kauasilbershlachparodes</string>
+    <string name="custom_url_scheme">com.aeliteestrangeira.kauasilbershlachparodes</string>
+</resources>

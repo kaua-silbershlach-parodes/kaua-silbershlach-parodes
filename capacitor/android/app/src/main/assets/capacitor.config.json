@@ -1,0 +1,15 @@
+{
+	"appId": "com.aeliteestrangeira.kauasilbershlachparodes",
+	"appName": "Kauã Silbershlach Parodes",
+	"webDir": "www",
+	"plugins": {
+		"CapacitorHttp": {
+			"enabled": true
+		},
+		"CapacitorUpdater": {
+			"autoUpdate": false,
+			"appId": "com.aeliteestrangeira.kauasilbershlachparodes",
+			"statsUrl": ""
+		}
+	}
+}
