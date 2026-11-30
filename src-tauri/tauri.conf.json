@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "app": {
+    "security": {
+      "csp": null
+    },
+    "windows": [
+      {
+        "height": 600,
+        "label": "main",
+        "minHeight": 480,
+        "minWidth": 640,
+        "title": "Kauã Silbershlach Parodes",
+        "width": 880
+      }
+    ],
+    "withGlobalTauri": true
+  },
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "icon": [
+      "icons/icon.ico",
+      "icons/icon.png"
+    ],
+    "targets": [
+      "nsis"
+    ],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    }
+  },
+  "identifier": "com.aeliteestrangeira.kauasilbershlachparodes",
+  "plugins": {
+    "updater": {
+      "endpoints": [
+        "https://github.com/kaua-silbershlach-parodes/kaua-silbershlach-parodes/releases/latest/download/latest.json"
+      ],
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ1RTM5NTZFRjlCMjQ0M0IKUldRN1JMTDVicFhqUmNXTVkvdXZNclprQ2t0d2x3dWw4ZTNpQkdVT3M5UzM5QmlYRTFwQksxRloK",
+      "windows": {
+        "installMode": "quiet"
+      }
+    }
+  },
+  "productName": "Kauã Silbershlach Parodes",
+  "version": "1.0.0"
+}

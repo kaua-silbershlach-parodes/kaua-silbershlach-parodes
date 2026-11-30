@@ -40,7 +40,7 @@ new projects copy it, rename it, and ship.
 
 Projects outside the Institute modules:
 
-- **ChatGPT Commander Elite** — desktop base and commander tooling
+- **Kauã Silbershlach Parodes** — desktop base and commander tooling
 - **LinkedIn Leadership Social** — leadership social base
 - **Udemy Printer Certificate** — certificate printing base
 - **Unified Collaboration Ops** — WebRTC collaboration operations
