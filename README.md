@@ -10,7 +10,8 @@ Every application starts from the **Machinery** base: a Rust/Tauri 2
 shell, the system WebView, signed GitHub auto-updates, and an optional
 local Elixir/OTP backend. The base lives in
 [platform-blank-template](https://github.com/kaua-silbershlach-parodes/platform-blank-template);
-new projects copy it, rename it, and ship.
+new projects copy it, rename it, and ship. The **Kauã Silbershlach
+Parodes** executable in this repository is my portfolio application.
 
 ## Institute modules
 
@@ -40,7 +41,7 @@ new projects copy it, rename it, and ship.
 
 Projects outside the Institute modules:
 
-- **Kauã Silbershlach Parodes** — desktop base and commander tooling
+- **ChatGPT Commander Elite** — desktop base and commander tooling
 - **LinkedIn Leadership Social** — leadership social base
 - **Udemy Printer Certificate** — certificate printing base
 - **Unified Collaboration Ops** — WebRTC collaboration operations
