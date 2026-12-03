@@ -47,18 +47,18 @@ The Institute is operated through one control plane. Every control action is a t
 
 ## Schedule of the Institute
 
-The Institute runs on a daily schedule, in the form of a presidential schedule. Every block is a ticket: ID + priority. The future engine reads this schedule and runs the day. Times are America/Sao_Paulo.
+The Institute runs on a daily schedule, in the form of a presidential schedule, modeled on President Donald Trump's private schedules, November 2018 – January 2019. Every block is a ticket: ID + priority. The future engine reads this schedule and runs the day. Times are America/Sao_Paulo.
 
-| Time | Duration | Block | Location | Project Officer | Ticket |
-|---|---|---|---|---|---|
-| 08:00 | 3 hr | EXECUTIVE TIME — review the shell, the tickets, the memory | Institute | Operator | Opened per action |
-| 09:27 | 30 min | INTELLIGENCE BRIEFING — Dark Web Monitoring, Independent Investigations | Institute | Virtual operator | Daily monitor |
-| 11:30 | 1 hr | CHECKPOINT CYCLE — ticket, work, 6-AI review, approval, publish, WhatsApp summary | Monitor | Virtual operator | Platform Ticket 009 (SCHEDULE) |
-| 12:30 | 1 hr | MODULE WORK — one module at a time, under interlock | Institute | Virtual operator | Platform Ticket 003 (URGENT) |
-| 13:30 | 30 min | PUBLISH — one verified unit, one commit | GitHub | Operator | Per authorization |
-| 14:00 | 2 hr | EXECUTIVE TIME — build, verify, prove | Institute | Operator | Opened per action |
-| 16:00 | 30 min | POLICY TIME — tickets, priorities, deadlines | Institute | Operator | Opened per action |
-| 16:30 | 1 hr | EXECUTIVE TIME — close the day, WhatsApp summary to CTI | Institute | Operator | Opened per action |
+| Time | Duration | Block | Location | Project Officer | Ticket | Press | Note |
+|---|---|---|---|---|---|---|---|
+| 08:00 | 3 hr | EXECUTIVE TIME — review the shell, the tickets, the memory | Institute | Operator | Opened per action | Closed | — |
+| 09:27 | 30 min | INTELLIGENCE BRIEFING — Dark Web Monitoring, Independent Investigations | Institute | Virtual operator | Daily monitor | Closed | New leaks become investigation entries. |
+| 11:30 | 1 hr | CHECKPOINT CYCLE — ticket, work, 6-AI review, approval, publish, WhatsApp summary | Monitor | Virtual operator | Platform Ticket 009 (SCHEDULE) | Pool | ChatGPT approves; summary to CTI. |
+| 12:30 | 1 hr | MODULE WORK — one module at a time, under interlock | Institute | Virtual operator | Platform Ticket 003 (URGENT) | Closed | One module at a time. |
+| 13:30 | 30 min | PUBLISH — one verified unit, one commit | GitHub | Operator | Per authorization | Open | PAT per authorization; one commit per unit. |
+| 14:00 | 2 hr | EXECUTIVE TIME — build, verify, prove | Institute | Operator | Opened per action | Closed | — |
+| 16:00 | 30 min | POLICY TIME — tickets, priorities, deadlines | Institute | Operator | Opened per action | Closed | Number cited in every communication. |
+| 16:30 | 1 hr | EXECUTIVE TIME — close the day, WhatsApp summary to CTI | Institute | Operator | Opened per action | Pool | Summary to CTI. |
 
 RON: The Institute — sealed. Nothing runs without a ticket.
 
