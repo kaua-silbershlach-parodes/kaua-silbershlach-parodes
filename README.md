@@ -69,12 +69,6 @@ Projects on this schedule:
 
 13 of the 14 projects in this README are archived. Only Institute Commander Elite runs live.
 
-## Life in Weeks
-
-![Kauã — Life in Weeks](docs/life-calendar.png)
-
-Born 8 August 2003. As of 3 December 2026: 8,518 days lived, 1,216 weeks of 4,680 (26.0%) on a 90-year grid. Memento mori — remember you will die.
-
 ## Other projects
 
 Projects outside the Institute modules:
