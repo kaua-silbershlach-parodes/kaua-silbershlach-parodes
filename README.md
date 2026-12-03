@@ -41,18 +41,18 @@ iOS lives in `capacitor/`.
 - **Exporter Elite Website** — website export module · version I.0.0
 - **WhatsApp Chat Leads AI** — leads module · version I.0.I
 
+## Control Plane HMI
+
+The Institute is operated through one control plane. Every control action is a ticket with two keys: an ID and a priority (1 EMERGENCY, 2 IMMEDIATE, 3 URGENT, 4 ROUTINE, 5 SCHEDULE). The response to an action is the ticket created and its number returned, and the number is cited in every following communication. The operator interface is the Muse Electron Monitor — guided test, guided conversation, checkpoint management, chat management, and the automatic cycle — with 48 external control actions. Nothing moves without a ticket; nothing is delivered without approval.
+
 ## Other projects
 
 Projects outside the Institute modules:
 
-- **ChatGPT Commander Elite** — desktop base and commander tooling
-- **LinkedIn Leadership Social** — leadership social base
-- **Udemy Printer Certificate** — certificate printing base
-- **Unified Collaboration Ops** — WebRTC collaboration operations
-- **bussines-heads-mindset** — article intelligence engine
-- **Colosseum by Mandalorian** — Oracle technique engine
-- **Oracle AI Blank Template** — Oracle AI application base
-- **Maturity Blank Template** — maturity assessment base
-- **Oxide OTP Blank Template** — one-time password base
+- **Business Heads Mindset** — article intelligence engine
+
+## The GitHub of the future
+
+An idle repo is an archived repo. Sealed by default. Modify only with a ticket: unarchive → work under interlock → verify → publish → archive again. Unarchiving has a deadline; if the work does not finish, it re-archives itself and the ticket records it. It runs inside the A Elite Estrangeira Institute, as a network holding all of us.
 
 This README was not reviewed by a human before posting.
