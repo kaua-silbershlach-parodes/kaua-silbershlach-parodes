@@ -6,7 +6,7 @@ updates.
 
 ## The base
 
-Every application starts from the **Machinery** base: a Rust/Tauri 2
+Every application starts from the **Rust-Tauri** base: a Rust/Tauri 2
 shell, the system WebView, signed GitHub auto-updates, and an optional
 local Elixir/OTP backend. The base lives in
 [platform-blank-template](https://github.com/kaua-silbershlach-parodes/platform-blank-template);
