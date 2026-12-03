@@ -43,7 +43,7 @@ iOS lives in `capacitor/`.
 
 ## Control Plane HMI
 
-The Institute is operated through one control plane. Every control action is a ticket with two keys: an ID and a priority (1 EMERGENCY, 2 IMMEDIATE, 3 URGENT, 4 ROUTINE, 5 SCHEDULE). The response to an action is the ticket created and its number returned, and the number is cited in every following communication. The operator interface is the Muse Electron Monitor — guided test, guided conversation, checkpoint management, chat management, and the automatic cycle — with 48 external control actions. Nothing moves without a ticket; nothing is delivered without approval.
+The Institute is operated through one control plane. Every control action is a ticket with two keys: an ID and a priority (1 EMERGENCY, 2 IMMEDIATE, 3 URGENT, 4 ROUTINE, 5 SCHEDULE). The response to an action is the ticket created and its number returned, and the number is cited in every following communication. The operator interface is the Muse Electron Monitor — guided test, guided conversation, checkpoint management, chat management, and the automatic cycle — with 48 external control actions. Nothing moves without a ticket; nothing is delivered without approval. The keys are machine-readable. Ticket ID, priority, and number are structured data, not prose, so production machinery reads the same control plane the operator reads: the virtual operator, the six interlocked AIs, and automated systems act on the same tickets. A machine knows what to do from the ticket alone.
 
 ## Other projects
 
