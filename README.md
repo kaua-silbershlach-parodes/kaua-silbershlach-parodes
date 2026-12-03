@@ -79,4 +79,6 @@ Projects outside the Institute modules:
 
 An idle repo is an archived repo. Sealed by default. Modify only with a ticket: unarchive → work under interlock → verify → publish → archive again. Unarchiving has a deadline; if the work does not finish, it re-archives itself and the ticket records it. It runs inside the A Elite Estrangeira Institute, as a network holding all of us.
 
+Sealed means read-only, enforced by GitHub itself: no push, no pull request, no issue, no change while a repo is archived. Unarchiving needs Administration permission; a write-only credential cannot open a sealed repo. The open window is bounded by the ticket's deadline, and while sealed, history cannot be rewritten — no reset, no force-push. Every unarchive is recorded in its ticket: what opened it, what changed, when it sealed again. The seal is verified after every close.
+
 This README was not reviewed by a human before posting.
