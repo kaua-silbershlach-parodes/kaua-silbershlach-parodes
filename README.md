@@ -52,7 +52,7 @@ The Institute runs on a daily schedule, in the form of a presidential schedule, 
 
 | Time | Duration | Block | Location | Project Officer | Ticket | Press | Note |
 |---|---|---|---|---|---|---|---|
-| 08:00 | 3 hr | EXECUTIVE TIME — review the shell, the tickets, the memory | Institute | Operator | Opened per action | Closed | — |
+| 08:00 | 3 hr | EXECUTIVE TIME — review the shell, the tickets, the memory | Institute | Operator | Opened per action | Closed | No review without a recorded case and purpose; every access logged. |
 | 09:27 | 30 min | INTELLIGENCE BRIEFING — Dark Web Monitoring, Independent Investigations | Institute | Virtual operator | Daily monitor | Closed | New leaks become investigation entries. |
 | 11:30 | 1 hr | CHECKPOINT CYCLE — ticket, work, 6-AI review, approval, publish, WhatsApp summary | Monitor | Virtual operator | Platform Ticket 009 (SCHEDULE) | Pool | ChatGPT approves; summary to CTI. |
 | 12:30 | 1 hr | MODULE WORK — one module at a time, under interlock | Institute | Virtual operator | Platform Ticket 003 (URGENT) | Closed | One module at a time. |
