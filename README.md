@@ -9,7 +9,8 @@ updates.
 Every application starts from the **Rust-Tauri** base: a Rust/Tauri 2
 shell, the system WebView, signed GitHub auto-updates, and an optional
 local Elixir/OTP backend. The base lives in
-[platform-blank-template](https://github.com/kaua-silbershlach-parodes/platform-blank-template);
+[platform-blank-template](https://github.com/kaua-silbershlach-parodes/platform-blank-template)
+(archived — sealed, read-only);
 new projects copy it, rename it, and ship. The **Kauã Silbershlach
 Parodes** executable in this repository is my portfolio application.
 The same release carries the Android build as a separate APK, the iOS
@@ -64,8 +65,8 @@ RON: The Institute — sealed. Nothing runs without a ticket.
 
 Projects on this schedule:
 
-- **Live (4)** — run on the daily schedule: `a-elite-estrangeira-institute`, `independent-investigations`, `institute-commander-elite`, `platform-blank-template`.
-- **Archived (16)** — sealed; each opens only under a ticket, with a deadline, and re-archives itself: `biblos-tenebraes-treasure`, `bussines-heads-mindset`, `career-ai-leadership-elite`, `content-notpad-illuminati`, `exporter-elite-website`, `illuminati-dwb-monitoring`, `illuminati-elite-extractor`, `illuminati-evolution-engine`, `illuminati-invicti-browser`, `illuminati-invicti-scanner`, `illuminati-language-globe`, `illuminati-robotic-sentinel`, `intelligent-writing-engine`, `kaua-silbershlach-parodes`, `oracle-ai-start-bussines`, `whatsapp-chat-leads-ai`.
+- **Live (2)** — run on the daily schedule: `a-elite-estrangeira-institute`, `institute-commander-elite`.
+- **Archived (18)** — sealed; each opens only under a ticket, with a deadline, and re-archives itself: `biblos-tenebraes-treasure`, `bussines-heads-mindset`, `career-ai-leadership-elite`, `content-notpad-illuminati`, `exporter-elite-website`, `illuminati-dwb-monitoring`, `illuminati-elite-extractor`, `illuminati-evolution-engine`, `illuminati-invicti-browser`, `illuminati-invicti-scanner`, `illuminati-language-globe`, `illuminati-robotic-sentinel`, `independent-investigations`, `intelligent-writing-engine`, `kaua-silbershlach-parodes`, `oracle-ai-start-bussines`, `platform-blank-template`, `whatsapp-chat-leads-ai`.
 
 13 of the 14 projects in this README are archived. Only Institute Commander Elite runs live.
 
